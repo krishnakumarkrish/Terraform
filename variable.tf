@@ -1,9 +1,9 @@
 variable "aws_region" {
-  default = "ap-south-1"
+  default = "us-east-1"
 }
 
 variable "ami_id" {
-  default = "ami-0dee22c13ea7a9a67" # Amazon Linux 2023 (ap-south-1)
+  default ="ami-000d209a4fc9822c4"
 }
 
 variable "instance_type" {
