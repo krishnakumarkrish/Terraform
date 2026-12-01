@@ -1,5 +1,5 @@
 output "instance_id" {
-  description = "EC2 iinstance ID"
+  description = "EC2 instance ID"
   value = aws_instance.my_ec2.id
 }
 
